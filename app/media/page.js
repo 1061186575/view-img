@@ -481,7 +481,7 @@ export default function MediaPage() {
                     className="fixed inset-0 bg-opacity-90 flex items-center justify-center z-50 p-4"
                     onClick={() => setSelectedVideo(null)}
                 >
-                    <div className="relative max-w-full max-h-full">
+                    <div className="relative max-w-full">
                         <button
                             className="absolute top-4 right-4 text-white hover:text-gray-300 z-10"
                             onClick={() => setSelectedVideo(null)}
@@ -492,7 +492,8 @@ export default function MediaPage() {
                             src={selectedVideo}
                             controls
                             autoPlay
-                            className="max-w-full max-h-full"
+                            playsInline
+                            className="block w-auto h-auto max-w-full max-h-[calc(100dvh-2rem)] object-contain"
                             onClick={(e) => e.stopPropagation()}
                         />
                     </div>
